@@ -284,7 +284,6 @@
       </div>
       <p>南山校区位于绍兴市越城区城南大道900号，与河西校区相邻，是数理信息学院、生命科学学院、医学院、马寅初经济管理与法学院、鲁迅人文学院、马克思主义学院、外国语学院、教育与心理学院的所在地。</p>
       <p>绍兴大学办学历史起源于1909年创办的山会初级师范学堂，鲁迅先生曾出任学堂监督（校长）；1996年组建绍兴文理学院，2026年更名为绍兴大学。学校拥有本部（河东、河西、南山）、兰亭、上虞、宋六陵等校区，占地面积2493.71亩，总建筑面积76.33万平方米，设有16个二级学院，全日制在校学生1.9万余人，校训为「修德求真」。</p>
-      
     </header>
 
     <nav class="legend glass" id="legend" aria-label="搜索定位与导览">
@@ -419,7 +418,7 @@
             // (-19.9,-38)，宽2.2、深9.5，北端扎进9号楼主体东端与东翼楼、
             // 南端扎进本楼主体东端与东翼楼；其西面与东翼楼西面错开0.3、
             // 不共面，避免同平面墙面闪烁）
-            parts: [{ dx: 1.8, dz: 0, w: 10.5, d: 3.9 }, { dx: 9.3, dz: 0, w: 4.8, d: 4.6 }, { dx: 1, dz: -2.85, w: 2.4, d: 2.4, hFrac: 0.6 }, { dx: 8.1, dz: -2.8, w: 2.2, d: 1.6, hFrac: 0.6 }],  // 主体/翼楼已收窄；两条连接段为三层高走廊（hFrac 0.6），只搭到9号楼南墙、不再穿模
+            parts: [{ dx: 1.8, dz: 0, w: 10.5, d: 3.9 }, { dx: 9.3, dz: 0, w: 4.8, d: 4.6 }, { dx: 1, dz: -2.85, w: 2.4, d: 2.4 }, { dx: 8.1, dz: -2.8, w: 2.2, d: 1.6 }],  // 主体/翼楼已收窄；两条连接段只搭到9号楼南墙、不再穿模
             note: '外国语学院教学楼，与9号楼连通：教研室、办公室与专业教室。' },
           { n: '9号楼', x: -25, z: -38.4, w: 22, d: 4.8, f: 5, t: 'teach',
             // 按官方规划图重做（2026-11-27）：主体居中（绝对 x -33.5..-20.5），
@@ -444,7 +443,7 @@
             // 由2加到2.35（全校区连接自查：原宽下相邻弧段只在内侧薄薄
             // 搭住、外缘留楔形缝；加宽后两段侧面在整个墙深内相交咬合、
             // 无缝无 notch）
-            parts: [{ dx: 3.04, dz: -7.12, w: 2.35, d: 2.1, r: 1.070 }, { dx: 4.20, dz: -8.80, w: 2.35, d: 2.1, r: 0.858 }, { dx: 5.70, dz: -10.20, w: 2.35, d: 2.1, r: 0.646 }, { dx: 7.45, dz: -11.25, w: 2.35, d: 2.1, r: 0.434 }, { dx: 9.38, dz: -11.90, w: 2.35, d: 2.1, r: 0.221 }, { dx: 11.41, dz: -12.14, w: 2.35, d: 2.1, r: 0.009 }, { dx: 13.44, dz: -11.94, w: 2.35, d: 2.1, r: -0.203 }, { dx: 14.6, dz: -6.9, w: 2, d: 8.4, hFrac: 0.6 }, { dx: 7.75, dz: -6.3, w: 9.5, d: 1.2, r: -0.339, hFrac: 0.6 }],  // 弧西端到9号楼细长斜连接建筑（2026-11-27 22:13 昊然按截图红区要求加）；两条连接段为三层高走廊（hFrac 0.6）
+            parts: [{ dx: 3.04, dz: -7.12, w: 2.35, d: 2.1, r: 1.070 }, { dx: 4.20, dz: -8.80, w: 2.35, d: 2.1, r: 0.858 }, { dx: 5.70, dz: -10.20, w: 2.35, d: 2.1, r: 0.646 }, { dx: 7.45, dz: -11.25, w: 2.35, d: 2.1, r: 0.434 }, { dx: 9.38, dz: -11.90, w: 2.35, d: 2.1, r: 0.221 }, { dx: 11.41, dz: -12.14, w: 2.35, d: 2.1, r: 0.009 }, { dx: 13.44, dz: -11.94, w: 2.35, d: 2.1, r: -0.203 }, { dx: 14.6, dz: -6.9, w: 2, d: 8.4 }, { dx: 7.75, dz: -6.3, w: 9.5, d: 1.2, r: -0.339 }],  // 弧西端到9号楼细长斜连接建筑（2026-11-27 22:13 昊然按截图红区要求加）
             note: '实验教学楼：医学院、生命与环境科学学院共享实验与实践教学用房。' },
           { n: '11号楼', x: -48, z: -20.6, w: 10, d: 3.9, f: 4, t: 'teach', note: '机械与电气工程学院教学楼：学院办公室、教研室与实验室，另有普通教室和多媒体教室。' },
           { n: '12号楼', x: -48, z: -26.2, w: 10, d: 3.9, f: 5, t: 'teach', note: '马克思主义学院教学楼：学院办公室、教研室与会议室。' },
@@ -1793,7 +1792,6 @@
           if (t === 'sport') return 1.0;    // 体育馆全亮   // 体育场馆
           return 0.4;
         }
-        var USE_GLB = true; // true: 用 Blender 精细模型 campus.glb 替换盒子楼；改 false 回退到原来的盒子生成（代码保留不删）
         BUILDINGS.forEach(function (b, idx) {
           var type = TYPE[b.t];
           var h = b.hm ? b.hm / 10 : b.f * 0.34; // 有米数标注按米数（1单位=10米），否则层数×3.4米
@@ -1801,14 +1799,6 @@
           grp.position.set(b.x, 0, b.z);
           if (b.rot) grp.rotation.y = b.rot;
           scene.add(grp);
-          if (USE_GLB) {
-            // glb 模式：楼体由 campus.glb 提供，这里只加与原来同位置的建筑名标签
-            var ly = (b.t === 'gate') ? 1.9 : (b.complex ? 2.85 : (b.pilotis ? 1.5 : h + 0.7));
-            var lx = (b.t === 'gate' || b.complex || b.pilotis) ? b.x : b.x + (b.ldx || 0);
-            var lz = (b.t === 'gate' || b.complex || b.pilotis) ? b.z : b.z + (b.ldz || 0);
-            addLabel(b.n, new THREE.Vector3(lx, ly, lz), 'lbl-' + b.t);
-            return;
-          }
           if (b.t === 'gate') {
             var pillarMat = flatMat(type.wall, 0.8);
             var roofMat = roofMaterial(type.roof, 0.7);
@@ -2196,52 +2186,6 @@
           addLabel(b.n, new THREE.Vector3(b.x + (b.ldx || 0), h + 0.7, b.z + (b.ldz || 0)), 'lbl-' + b.t);
         });
 
-        /* ---------------- Blender 精细模型：campus.glb 替换盒子楼 ---------------- */
-        // glb 里 44 个节点与 BUILDINGS 按楼名一一对应、坐标已对齐，加载后放原点即可；
-        // 每栋的网格挂上 userData.b / userData.grp 并进 pickables，点击拾取与信息卡逻辑不变
-        if (USE_GLB) {
-          if (!THREE.GLTFLoader) {
-            showErr('GLTFLoader 不可用，精细模型未能加载');
-          } else {
-            var onGlbLoaded = function (gltf) {
-              var root = gltf.scene;
-              var byName = {};
-              BUILDINGS.forEach(function (b) { byName[b.n] = b; });
-              root.children.forEach(function (node) {
-                var b = byName[node.name];
-                if (!b) return;
-                node.traverse(function (o) {
-                  if (o.isMesh) {
-                    o.castShadow = true;
-                    o.receiveShadow = true;
-                    o.userData.b = b;
-                    o.userData.grp = node;
-                    pickables.push(o);
-                  }
-                });
-              });
-              scene.add(root);
-            };
-            var onGlbError = function (err) {
-              showErr('campus.glb 加载失败：' + (err && err.message ? err.message : err));
-            };
-            // 加载策略：先试同目录 campus.glb（本地）；没有时（如 GitHub Pages 无法托管二进制）
-            // 再拼 glb-b64-1..4.txt 四段 base64 文本解码。两条路都通。
-            new THREE.GLTFLoader().load('campus.glb', onGlbLoaded, undefined, function () {
-              var parts = ['glb-b64-1.txt', 'glb-b64-2.txt', 'glb-b64-3.txt', 'glb-b64-4.txt'];
-              Promise.all(parts.map(function (p) {
-                return fetch(p).then(function (r) { if (!r.ok) throw new Error(p + ' HTTP ' + r.status); return r.text(); });
-              })).then(function (texts) {
-                var bin = atob(texts.join('').replace(/\s+/g, ''));
-                var buf = new ArrayBuffer(bin.length);
-                var u8 = new Uint8Array(buf);
-                for (var i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i);
-                new THREE.GLTFLoader().parse(buf, '', onGlbLoaded, onGlbError);
-              }).catch(onGlbError);
-            });
-          }
-        }
-
         /* ---------------- 树木（InstancedMesh） ---------------- */
         (function () {
           var spots = [];
@@ -2355,18 +2299,17 @@
           for (var mt3 = 0; mt3 < 2; mt3++) spots.push([18.6, -18.5 + mt3 * 3.6, 0.9]);   // 景岳路西侧（只留体育馆北墙以北两棵，原后两棵种进体育馆里了）
           [24, 29, 33.5, 43, 46].forEach(function (tx) { spots.push([tx, -31.2, 0.95]); }); // 6号楼北侧绿化带（避开停车场）
           [-15, -11, -8, -1.5, 2, 8, 11.5].forEach(function (tz) { spots.push([-8.7, tz, 0.85]); }); // 阳明湖东岸行道树（避开长椅、斜木桥桥头与路灯）
-          // 行道树 / 庭院树：松树（四层锥）与阔叶树（三团树冠）两类，全部 InstancedMesh 复用几何体与材质；
-          // 高度按真实比例收合理（1单位=10米）：阔叶树约 7–12 米、松树约 9–14 米，不再高过教学楼
+          // 行道树 / 庭院树：松树（三层锥）与阔叶树（团状树冠）两类，全部 InstancedMesh 复用几何体与材质
           var pines = [], broads = [];
           spots.forEach(function (s) { (rnd() < 0.36 ? pines : broads).push(s); });
           var dummy = new THREE.Object3D();
           var col = new THREE.Color();
-          var trunkGeo = new THREE.CylinderGeometry(0.05, 0.09, 0.44, 7);
+          var trunkGeo = new THREE.CylinderGeometry(0.075, 0.115, 0.52, 6);
           var trunkMat = flatMat(0x6d5237, 0.95);
-          var pineGeo = new THREE.ConeGeometry(0.54, 0.66, 9);
-          var pineMat = new THREE.MeshStandardMaterial({ color: 0x30573a, roughness: 0.95, metalness: 0, flatShading: true });
-          var broadGeo = new THREE.IcosahedronGeometry(0.54, 1);
-          var broadMat = new THREE.MeshStandardMaterial({ color: 0x4b7c3c, roughness: 0.92, metalness: 0, flatShading: true });
+          var pineGeo = new THREE.ConeGeometry(0.6, 1.1, 8);
+          var pineMat = flatMat(0x30573a, 0.95);
+          var broadGeo = new THREE.IcosahedronGeometry(0.6, 1);
+          var broadMat = flatMat(0x4b7c3c, 0.92);
           function makeInst(geo, mat, n) {
             var m = new THREE.InstancedMesh(geo, mat, Math.max(1, n));
             m.castShadow = true;
@@ -2378,11 +2321,9 @@
           var cone1 = makeInst(pineGeo, pineMat, pines.length);
           var cone2 = makeInst(pineGeo, pineMat, pines.length);
           var cone3 = makeInst(pineGeo, pineMat, pines.length);
-          var cone4 = makeInst(pineGeo, pineMat, pines.length);
           var trunkB = makeInst(trunkGeo, trunkMat, broads.length);
           var crownA = makeInst(broadGeo, broadMat, broads.length);
           var crownB = makeInst(broadGeo, broadMat, broads.length);
-          var crownC = makeInst(broadGeo, broadMat, broads.length);
           function place(inst, i, x, y, z, sx, sy, sz, ry) {
             dummy.position.set(x, y, z);
             dummy.scale.set(sx, sy, sz);
@@ -2391,31 +2332,26 @@
             inst.setMatrixAt(i, dummy.matrix);
           }
           pines.forEach(function (s, i) {
-            var x = s[0], z = s[1], sc = Math.min(s[2], 1.2), ry = rnd() * Math.PI;
-            place(trunkP, i, x, 0.22 * sc, z, sc, sc, sc, ry);
-            place(cone1, i, x, 0.5 * sc, z, sc * 1.05, sc, sc * 1.05, ry);
-            place(cone2, i, x, 0.74 * sc, z, sc * 0.84, sc * 0.9, sc * 0.84, ry);
-            place(cone3, i, x, 0.96 * sc, z, sc * 0.62, sc * 0.8, sc * 0.62, ry);
-            place(cone4, i, x, 1.14 * sc, z, sc * 0.4, sc * 0.66, sc * 0.4, ry);
+            var x = s[0], z = s[1], sc = s[2], ry = rnd() * Math.PI;
+            place(trunkP, i, x, 0.26 * sc, z, sc, sc, sc, ry);
+            place(cone1, i, x, 0.52 * sc, z, sc * 1.02, sc, sc * 1.02, ry);
+            place(cone2, i, x, 0.98 * sc, z, sc * 0.78, sc * 0.86, sc * 0.78, ry);
+            place(cone3, i, x, 1.33 * sc, z, sc * 0.52, sc * 0.62, sc * 0.52, ry);
             col.setHSL(0.30 + rnd() * 0.04, 0.34, 0.22 + rnd() * 0.07);
             cone1.setColorAt(i, col);
             cone2.setColorAt(i, col);
             cone3.setColorAt(i, col);
-            cone4.setColorAt(i, col);
           });
           broads.forEach(function (s, i) {
-            var x = s[0], z = s[1], sc = Math.min(s[2], 1.15), ry = rnd() * Math.PI * 2;
-            place(trunkB, i, x, 0.23 * sc, z, sc, sc * 1.05, sc, ry);
-            place(crownA, i, x, 0.74 * sc, z, sc * 1.0, sc * 0.84, sc * 1.0, ry);
-            place(crownB, i, x + (rnd() - 0.5) * 0.5 * sc, 0.94 * sc, z + (rnd() - 0.5) * 0.5 * sc,
-              sc * 0.62, sc * 0.54, sc * 0.62, ry);
-            place(crownC, i, x + (rnd() - 0.5) * 0.62 * sc, 0.62 * sc, z + (rnd() - 0.5) * 0.62 * sc,
-              sc * 0.5, sc * 0.44, sc * 0.5, ry);
+            var x = s[0], z = s[1], sc = s[2], ry = rnd() * Math.PI * 2;
+            place(trunkB, i, x, 0.27 * sc, z, sc, sc * 1.05, sc, ry);
+            place(crownA, i, x, 0.94 * sc, z, sc * 0.98, sc * 0.86, sc * 0.98, ry);
+            place(crownB, i, x + (rnd() - 0.5) * 0.46 * sc, 1.2 * sc, z + (rnd() - 0.5) * 0.46 * sc,
+              sc * 0.58, sc * 0.5, sc * 0.58, ry);
             col.setHSL(0.27 + rnd() * 0.06, 0.38, 0.28 + rnd() * 0.12);
             crownA.setColorAt(i, col);
             col.setHSL(0.28 + rnd() * 0.05, 0.4, 0.32 + rnd() * 0.1);
             crownB.setColorAt(i, col);
-            crownC.setColorAt(i, col);
           });
         })();
 
