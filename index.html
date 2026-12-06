@@ -2372,6 +2372,11 @@
             var bx = 24.52 + 0.949 * bt, bz = -50.71 + 0.314 * bt;
             if (!blocked(bx, bz)) spots.push([bx, bz, 0.9]);
           }
+          // 城南大道东侧行道树（校外一侧，与西侧绿化带同款成排，距中心线2.9，blocked 过滤）
+          for (var et = -25; et <= 35; et += 3) {
+            var ex2 = 31.09 + 0.949 * et, ez2 = -48.25 + 0.314 * et;
+            if (!blocked(ex2, ez2)) spots.push([ex2, ez2, 0.9]);
+          }
           // 行道树 / 庭院树：松树（三层锥）与阔叶树（团状树冠）两类，全部 InstancedMesh 复用几何体与材质
           var pines = [], broads = [];
           spots.forEach(function (s) { (rnd() < 0.36 ? pines : broads).push(s); });
